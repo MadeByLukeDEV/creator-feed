@@ -1,0 +1,8 @@
+# Creators to watch. One line per account:   Name | platform | account
+# platform: youtube, tiktok, instagram
+#   youtube   -> @handle (or a UC... channel id)
+#   tiktok    -> username (with or without @), fetched through RSSHub
+#   instagram -> username; NOT fetched (avoids bans), shown as a quick link to check by hand
+# Lines starting with # are ignored. Same Name on several lines = grouped as one creator.
+
+Selphy | youtube | @aboutselphy
