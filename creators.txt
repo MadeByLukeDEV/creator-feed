@@ -6,3 +6,5 @@
 # Lines starting with # are ignored. Same Name on several lines = grouped as one creator.
 
 Selphy | youtube | @aboutselphy
+Chap | youtube | @worldofchap
+Chap | tiktok | @worldofchap
